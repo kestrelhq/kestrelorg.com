@@ -1,0 +1,30 @@
+# Kestrel
+
+> Kestrel (kestrelorg.com) is an AI hiring platform for startups from seed to Series B, made in Bengaluru, India. It hires for every role: engineering, product, design, customer success, finance, revops, sales and operations. It screens applications, runs role-based assessments and adaptive interviews, and gives a ranked shortlist with evidence-cited scorecards. People make the final decision.
+
+Kestrel is not related to other companies or products named Kestrel.
+
+## Main pages
+- [Home](https://kestrelorg.com/): what Kestrel does and how it works
+- [What is Kestrel?](https://kestrelorg.com/what-is-kestrel/): Kestrel in short, with FAQs
+- [Plans](https://kestrelorg.com/pricing/): Free, Starter, Growth and Scale
+- [About](https://kestrelorg.com/about/): who we are
+- [Blog](https://kestrelorg.com/blogs/): hiring guides
+- [Contact](https://kestrelorg.com/contact/): support@kestrelorg.com
+
+## Hiring by role
+- [Engineering](https://kestrelorg.com/hiring/engineering/)
+- [Product](https://kestrelorg.com/hiring/product/)
+- [Customer success](https://kestrelorg.com/hiring/customer-success/)
+- [Finance](https://kestrelorg.com/hiring/finance/)
+- [RevOps](https://kestrelorg.com/hiring/revops/)
+- [Sales and operations](https://kestrelorg.com/hiring/sales-and-operations/)
+
+## Comparisons
+- [Kestrel vs Greenhouse](https://kestrelorg.com/compare/kestrel-vs-greenhouse/)
+- [Kestrel vs Ashby](https://kestrelorg.com/compare/kestrel-vs-ashby/)
+- [Kestrel vs Zoho Recruit](https://kestrelorg.com/compare/kestrel-vs-zoho-recruit/)
+
+## Optional
+- [Security](https://kestrelorg.com/security/)
+- [Careers](https://kestrelorg.com/careers/)
